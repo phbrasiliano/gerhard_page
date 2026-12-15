@@ -141,10 +141,10 @@ def works_rows(works):
     for number, work in enumerate(works, start=1):
         rows.append(
             f'            <tr data-instruments="{esc("|".join(work["instruments"]))}">'
-            f"<td>{number}</td>"
-            f'<td>{esc(work["name"])}</td>'
-            f'<td>{esc(work["instruments_text"])}</td>'
-            f'<td>{esc(format_date(work["date"]))}</td></tr>'
+            f'<td class="work-no">{number}</td>'
+            f'<td class="work-name">{esc(work["name"])}</td>'
+            f'<td class="work-instruments">{esc(work["instruments_text"])}</td>'
+            f'<td class="work-date">{esc(format_date(work["date"]))}</td></tr>'
         )
     return "\n".join(rows)
 
