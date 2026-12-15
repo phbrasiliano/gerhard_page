@@ -138,7 +138,6 @@
     "instruments_text": "2x Mand., Manda., Git., Kb.",
     "instruments": [
       "Mandoline",
-      "Mandole",
       "Mandola",
       "Gitarre",
       "Kontrabass"
@@ -763,7 +762,6 @@
     "instruments_text": "2 Vl., Vla., Vc., Klav.",
     "instruments": [
       "Violine",
-      "Violine",
       "Cello",
       "Klavier"
     ]
@@ -940,7 +938,6 @@
     "date": 2012,
     "instruments_text": "2 Vl., Vla.,Vc., Klav.",
     "instruments": [
-      "Violine",
       "Violine",
       "Cello",
       "Klavier"
@@ -2397,7 +2394,6 @@
       "Horn",
       "Violine",
       "Viola",
-      "Cello",
       "Kontrabass",
       "Schlagzeug"
     ]
@@ -3106,7 +3102,7 @@
       "Trompete",
       "Horn",
       "Posaune",
-      "Tuba",
+      "Basstuba",
       "Klavier"
     ]
   },
@@ -3306,7 +3302,7 @@
     "date": 2022,
     "instruments_text": "Violine solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
     "instruments": [
-      "Violone",
+      "Violine",
       "Klavier",
       "Orchester"
     ]
@@ -3652,7 +3648,7 @@
     "date": 2023,
     "instruments_text": "2 Vl., Vla., Vc., Klav.",
     "instruments": [
-      "Violone",
+      "Violine",
       "Viola",
       "Cello",
       "Klavier"
@@ -4014,8 +4010,7 @@
       "Fagott",
       "Violine",
       "Viola",
-      "Cello",
-      "Klavier"
+      "Cello"
     ]
   },
   {
@@ -4248,7 +4243,7 @@
       "Oboe",
       "Fagott",
       "Horn",
-      "Vioine",
+      "Violine",
       "Klavier"
     ]
   },
@@ -4353,7 +4348,7 @@
       "Trompete",
       "Posaune",
       "Violine",
-      "Bontrabass",
+      "Kontrabass",
       "Klavier"
     ]
   },
@@ -4409,7 +4404,7 @@
     "date": 2025,
     "instruments_text": "2 Klar., Klav.",
     "instruments": [
-      "Klatinette",
+      "Klarinette",
       "Klavier"
     ]
   },
@@ -4424,11 +4419,11 @@
       "Horn",
       "Posaune",
       "Basstuba",
-      "Viloine",
+      "Violine",
       "Viola",
       "Cello",
       "Kontrabass",
-      "Pauke",
+      "Pauken",
       "Schlagzeug"
     ]
   },
@@ -4457,7 +4452,7 @@
       "Cello",
       "Kontrabass",
       "Klavier",
-      "Pauke",
+      "Pauken",
       "Schlagzeug"
     ]
   },
@@ -4557,7 +4552,7 @@
       "Cello",
       "Kontrabass",
       "Klavier",
-      "Pauke",
+      "Pauken",
       "Schlagzeug"
     ]
   },
@@ -4654,11 +4649,11 @@
       "Horn",
       "Posaune",
       "Basstuba",
-      "Viloine",
+      "Violine",
       "Viola",
       "Cello",
       "Kontrabass",
-      "Pauke",
+      "Pauken",
       "Schlagzeug"
     ]
   },
