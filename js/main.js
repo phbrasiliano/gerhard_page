@@ -1,148 +1,82 @@
-function navLangSwitch(lang){
-  if (lang == "en") {
-    $("#homeNav").text("Gerhard Stalze");
-    $("#bioNav").text("About");
-    $("#worksNav").text("Works");
-    $("#contactNav").text("Contact");
-    $("#lanButton").text("DE");
-  } else {
-    $("#homeNav").text("Gerhard Stalze");
-    $("#bioNav").text("Über mich");
-    $("#worksNav").text("Werk");
-    $("#contactNav").text("Kontakt");
-    $("#lanButton").text("EN");
-  }
+var NAV_LABELS = {
+  de: { home: "Gerhard Stalze", bio: "Über mich", works: "Werk",  contact: "Kontakt", lang: "EN" },
+  en: { home: "Gerhard Stalze", bio: "About",     works: "Works", contact: "Contact", lang: "DE" }
+};
+
+function navLangSwitch(lang) {
+  var labels = NAV_LABELS[lang];
+  $("#homeNav").text(labels.home);
+  $("#bioNav").text(labels.bio);
+  $("#worksNav").text(labels.works);
+  $("#contactNav").text(labels.contact);
+  $("#lanButton").text(labels.lang);
+  // Keep the document language in step, for screen readers and search engines.
+  document.documentElement.lang = lang;
 }
 
-$(document).ready(function(){
-    var language = "de";
-    var content = "home"
-    var instFilter = false;
+$(document).ready(function () {
+  var language = "de";
+  var content = "home";
 
-    tableGenerator(songJson);
-    filterGenerator(instrumentList);
-    navLangSwitch();
+  tableGenerator(songJson);
+  filterGenerator(instrumentList);
+  navLangSwitch(language);
 
-    $("#homeNav").click(function(){
-      content = "home";
-      $(".navbar a").removeClass("active");
-      $(this).addClass("active")
-      $(".content").fadeOut().promise().done(function(){
-        $("." + content + "." + language).fadeIn();
-      });
+  // Fade out whatever is visible and show the current section in the current language.
+  function showContent() {
+    $(".content").fadeOut().promise().done(function () {
+      $("." + content + "." + language).fadeIn();
     });
+  }
 
-    $("#bioNav").click(function(){
-      content = "bio";
-      $(".navbar a").removeClass("active");
-      $(this).addClass("active")
-      $(".content").fadeOut().promise().done(function(){
-        $("." + content + "." + language).fadeIn();
-      });
+  function showSection(navLink, section) {
+    content = section;
+    $(".navbar a").removeClass("active");
+    $(navLink).addClass("active");
+    showContent();
+  }
 
-    });
+  $("#homeNav").click(function (e) { e.preventDefault(); showSection(this, "home"); });
+  $("#bioNav").click(function (e) { e.preventDefault(); showSection(this, "bio"); });
+  $("#worksNav").click(function (e) { e.preventDefault(); showSection(this, "works"); });
+  $("#contactNav").click(function (e) { e.preventDefault(); showSection(this, "contact"); });
 
-    $("#worksNav").click(function(){
-      content = "works";
-      $(".navbar a").removeClass("active");
-      $(this).addClass("active")
-      $(".content").fadeOut().promise().done(function(){
-        $("." + content + "." + language).fadeIn();
-      });
+  $("#lanButton").click(function (e) {
+    e.preventDefault();
+    language = (language === "de") ? "en" : "de";
+    navLangSwitch(language);
+    showContent();
+  });
 
-    });
-      $("#contactNav").click(function(){
-        content = "contact";
-        $(".navbar a").removeClass("active");
-        $(this).addClass("active")
-        $(".content").fadeOut().promise().done(function(){
-          $("." + content + "." + language).fadeIn();
-        });
-
-    });
-
-    $("#lanButton").click(function(){
-      if(language != "de"){
-        language = "de";
-        $(this).addClass(language)
-        navLangSwitch("de");
-        $(".content").fadeOut().promise().done(function(){
-          $("." + content + "." + language).fadeIn();
-        });
-      }else{
-        language = "en";
-        $(this).addClass(language)
-        navLangSwitch("en");
-        $(".content").fadeOut().promise().done(function(){
-          $("." + content + "." + language).fadeIn();
-        });
-      };
-    });
-
-    $('.dropdown-item').click(function(){
-      if ($(this).hasClass("reset")) {
-        $("#dropDownDe a").each(function () {
-            $(this).removeClass("active");
-        });
-        $("#dropDownEn a").each(function () {
-            $(this).removeClass("active");
-        });
-        $(this).addClass("active");
-        $(".table").fadeOut().promise().done(function () {
-            $("#tbodyDe tr").each(function () {
-                $(this).css("display", "");
-            });
-            $("#tbodyEn tr").each(function () {
-                $(this).css("display", "");
-            });
-            $(this).fadeIn();
-        });
-
-        return; // Exit the function early since this is a reset action
+  // Instrument filter. Both language tables and both dropdowns are kept in sync,
+  // so switching language keeps the same filter applied and highlighted.
+  // Pass null to show every work.
+  function applyFilter(instrument) {
+    var items = $("#dropDownDe .dropdown-item, #dropDownEn .dropdown-item");
+    items.removeClass("active");
+    if (instrument === null) {
+      items.filter(".reset").addClass("active");
+    } else {
+      items.filter(function () { return $(this).text() === instrument; }).addClass("active");
     }
-      if($(this).hasClass("active")){
-        $(this).removeClass("active");
-        $(".table").fadeOut().promise().done(function(){
-          $(".dropdown-item.reset").addClass("active");
-          $("#tbodyDe tr").each(function(){
-            $(this).css("display", "");
-          });
-          $("#tbodyEn tr").each(function(){
-            $(this).css("display", "");
-          });
-          $(this).fadeIn();
-        });
-      }else{
-        $("#dropDownDe a").each(function(){
-          $(this).removeClass("active");
-        });
-        $("#dropDownEn a").each(function(){
-          $(this).removeClass("active");
-        });
-        $(this).addClass("active");
-        var instrumentSelect = $(this).text();
-        $(".table").fadeOut().promise().done(function(){
-          $("#tbodyDe tr").each(function(){
-            $(this).css("display", "");
 
-            var instrumentList = $(this).find(".instrumentList").text().split(',');
-
-            if( !(instrumentList.includes(instrumentSelect))){
-              $(this).css("display", "none");
-            };
-          });
-          $("#tbodyEn tr").each(function(){
-            $(this).css("display", "");
-
-            var instrumentList = $(this).find(".instrumentList").text().split(',');
-
-            if( !(instrumentList.includes(instrumentSelect))){
-              $(this).css("display", "none");
-            };
-          });
-          $(this).fadeIn();
-
-        }); // end of promise function
-      };
+    $(".table").fadeOut().promise().done(function () {
+      $("#tbodyDe tr, #tbodyEn tr").each(function () {
+        var instruments = $(this).find(".instrumentList").text().split(",");
+        var visible = instrument === null || instruments.includes(instrument);
+        $(this).css("display", visible ? "" : "none");
+      });
+      this.fadeIn();
     });
+  }
+
+  $(".dropdown-item").click(function (e) {
+    e.preventDefault();
+    // Clicking "All", or clicking the active instrument again, clears the filter.
+    if ($(this).hasClass("reset") || $(this).hasClass("active")) {
+      applyFilter(null);
+    } else {
+      applyFilter($(this).text());
+    }
+  });
 });

@@ -1,7 +1,7 @@
 // Generates the table with all of Gerhards compositions,
 // out of a json file.
 function tableGenerator(json){
-  len = Object.keys(json).length;
+  var len = Object.keys(json).length;
   for (var i=1; i < len; i++) {
 
       var row = $("<tr>").addClass();

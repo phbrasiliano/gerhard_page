@@ -4,7 +4,7 @@
 
 
 function filterGenerator(list){
-  len = Object.keys(list).length;
+  var len = Object.keys(list).length;
   for (var i=0; i < len; i++){
     var item = $("<a>").addClass("dropdown-item").text(list[i]).attr("href", "#");
 
