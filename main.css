@@ -10,7 +10,28 @@ h1, h2 {
 
 .cover-subtitle {
   font-size: 2em;
+  font-weight: 500;
+  line-height: 1.2;
   padding-top: 0.5em;
+}
+
+/* Main heading of the inner pages; looks like the old h2 headings. */
+.page-title {
+  font-size: 2em;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.bio-lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* The filter toggle is a <button> now; keep the old link look. */
+#filterButton {
+  color: #000;
+  text-decoration: underline;
 }
 
 .contact-heading {

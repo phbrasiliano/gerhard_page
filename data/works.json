@@ -1,0 +1,4723 @@
+[
+  {
+    "name": "\"Polymorphismen\"",
+    "type": "21 Stücke",
+    "date": 1980,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Sonatine",
+    "type": "3 Sätze",
+    "date": 1980,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Frühe Klavierstücke",
+    "type": "3 Stücke",
+    "date": 1980,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Streichtriosatz",
+    "type": "1 Satz",
+    "date": 1980,
+    "instruments_text": "2 Vl., Vla.",
+    "instruments": [
+      "Violine",
+      "Viola"
+    ]
+  },
+  {
+    "name": "Klavierstück I",
+    "type": "1 Satz",
+    "date": 1988,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klavierstück II",
+    "type": "1 Satz",
+    "date": 1992,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Rondo für Blechbläserquintett *",
+    "type": "1 Satz",
+    "date": 1992,
+    "instruments_text": "2 Trp., Hrn., Pos.+ Bt.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba"
+    ]
+  },
+  {
+    "name": "Scherzo für Blechbläsertrio *",
+    "type": "1 Satz",
+    "date": 1992,
+    "instruments_text": "Trp., Hrn., Pos.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune"
+    ]
+  },
+  {
+    "name": "Andante",
+    "type": "1 Satz",
+    "date": 1993,
+    "instruments_text": "Asax., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Fantasie",
+    "type": "1 Satz",
+    "date": 1995,
+    "instruments_text": "Asax., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klavierstück III",
+    "type": "1 Satz",
+    "date": 1995,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Saxophonquartett",
+    "type": "4 Sätze",
+    "date": 1995,
+    "instruments_text": "Ssax., Asax., Tsax., Bsax.",
+    "instruments": [
+      "Sopransaxophon",
+      "Altsaxophon",
+      "Tenorsaxophon",
+      "Baritonsaxophon"
+    ]
+  },
+  {
+    "name": "Sextett",
+    "type": "3 Sätze",
+    "date": 1995,
+    "instruments_text": "2 Git., Fl., Klar., Vl., Vc.",
+    "instruments": [
+      "Gitarre",
+      "Flöte",
+      "Klarinette",
+      "Violine",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Divertimento für Zupforchester",
+    "type": "5 Sätze",
+    "date": 1996,
+    "instruments_text": "2x Mand., Manda., Git., Kb.",
+    "instruments": [
+      "Mandoline",
+      "Mandole",
+      "Mandola",
+      "Gitarre",
+      "Kontrabass"
+    ]
+  },
+  {
+    "name": "Sonatine",
+    "type": "3 Sätze",
+    "date": 1996,
+    "instruments_text": "Pos., Klav.",
+    "instruments": [
+      "Posaune",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Stücke für 4 Trompeten oder auch 4 Hörner *",
+    "type": "3 Stücke",
+    "date": 1997,
+    "instruments_text": "4 Trp., oder 4 Hrn. ",
+    "instruments": [
+      "Trompete"
+    ]
+  },
+  {
+    "name": "5 Kleine Klavierstücke für Ursula",
+    "type": "5 Stücke",
+    "date": 1997,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12 Liebeslieder",
+    "type": "12 Lieder",
+    "date": 1997,
+    "instruments_text": "Ges., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "\"Für Dich und mich\"",
+    "type": "7 Stücke",
+    "date": 1998,
+    "instruments_text": "Klav. 4h.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "\"Mini Klavier\" für junge Pianisten",
+    "type": "24 Stücke",
+    "date": 1998,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Sonatine",
+    "type": "3 Sätze",
+    "date": 1998,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Stücke für junge Streicher",
+    "type": "4 Stücke",
+    "date": 1998,
+    "instruments_text": "3x Vi., Vc. Oder 2 Vl., Vla., Vc. ",
+    "instruments": [
+      "Orchester",
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Brüsseler-Fantasie",
+    "type": "1 Satz",
+    "date": 1998,
+    "instruments_text": "Klav. solo, Picc., 2 Fl. Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc., Kb., Schz. ",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Saxophonkonzert",
+    "type": "3 Sätze",
+    "date": 1998,
+    "instruments_text": "Asax.solo, Picc., 2 Fl., 2 Ob., 2 Klar., 2 Fag., Kfag., Trp. 2 Hrn., 2x Vl., Vla., Vc., Kb., Schz.",
+    "instruments": [
+      "Altsaxophon",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "1. Klavierquintett",
+    "type": "2 Sätze",
+    "date": 1999,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "10 x 2  für 20 Bläser *",
+    "type": "5 Sätze",
+    "date": 1999,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., 2 Sax., 2 Fag., 2 Trp., 2 Flhrn., 2 Hrn., 2 Pos., 2 Bt.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "2 Ringelnatz-Lieder",
+    "type": "2 Lieder",
+    "date": 1999,
+    "instruments_text": "Ges., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2+10 Konzert f. 2 Git. u. Kammerensemble*",
+    "type": "3 Sätze",
+    "date": 1999,
+    "instruments_text": "2 Git. Solo, Fl., Ob., Klar., Hrn., Fag., 2 Vl., Vla., Vc., Kb.",
+    "instruments": [
+      "Gitarre",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "3 Stücke für Orgel",
+    "type": "3 Stücke",
+    "date": 1999,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "3 Thomas Hanisch - Lieder",
+    "type": "3 Lieder",
+    "date": 1999,
+    "instruments_text": "Ges., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Muttertagslied",
+    "type": "1 Lied",
+    "date": 1999,
+    "instruments_text": "Ges., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orgelfantasie I",
+    "type": "1 Satz",
+    "date": 1999,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "\"Die Schlüsselblume\" Oper für Kinder v. S. Helting",
+    "type": "10 Bilder",
+    "date": 2000,
+    "instruments_text": "Sänger(innen), Chor, Kinderchor, 1 Sprecher 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., 2x Vl., Vla., Vc.,Kb., Pauk., Schz.",
+    "instruments": [
+      "Gesang",
+      "Chor",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "2 Elementarphantasien",
+    "type": "2 Stücke",
+    "date": 2001,
+    "instruments_text": "Männerchor  T/T/B/B",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Horn",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klavierseptett *",
+    "type": "4 Sätze",
+    "date": 2000,
+    "instruments_text": "Fl., Ob., Hrn., Vla., Vc., Kb. Klav.",
+    "instruments": [
+      "Gesang"
+    ]
+  },
+  {
+    "name": "5 Joachim Ringelnatz - Lieder",
+    "type": "5 Lieder",
+    "date": 2001,
+    "instruments_text": "Kinderchor + Klav.",
+    "instruments": [
+      "Chor",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Blasodie *",
+    "type": "1 Satz",
+    "date": 2001,
+    "instruments_text": "2 Fl., 3 Klar.,  Bklar., Fag., 2 Asax., Tsax., Bsax., 4 Trp., 3 Hrn., 2 Pos., 2 Bt., Pauk., Schz.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "ABA",
+    "type": "7 Stücke",
+    "date": 2001,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Gitarreduette",
+    "type": "5 Stücke",
+    "date": 2001,
+    "instruments_text": "2 Git.   ",
+    "instruments": [
+      "Gitarre"
+    ]
+  },
+  {
+    "name": "\"Flaffy\" Musikalische Zeichnungen nach S. Helting",
+    "type": "30 Stücke",
+    "date": 2002,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Streichquartett",
+    "type": "3 Sätze",
+    "date": 2002,
+    "instruments_text": "2 Vl., Vla., Vc. ",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "3 Kleine Stücke",
+    "type": "3 Stücke",
+    "date": 2023,
+    "instruments_text": "Ob., Klav.",
+    "instruments": [
+      "Gesang"
+    ]
+  },
+  {
+    "name": "Für Barbara ",
+    "type": "30 Stücke",
+    "date": 2002,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Mandoline und Gitarre",
+    "type": "2 Stücke",
+    "date": 2002,
+    "instruments_text": "Mand., Git.",
+    "instruments": [
+      "Mandoline",
+      "Gitarre"
+    ]
+  },
+  {
+    "name": "Nach der Arbeit",
+    "type": "5 Stücke",
+    "date": 2002,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Kleine Duette",
+    "type": "3 Stücke",
+    "date": 2023,
+    "instruments_text": "Fl., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klaviertrio",
+    "type": "3 Sätze",
+    "date": 2023,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Violinsonate ",
+    "type": "3 Sätze",
+    "date": 2003,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Sonatine",
+    "type": "3 Sätze",
+    "date": 2003,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Concertino für Violine und Orchester",
+    "type": "3 Sätze",
+    "date": 2003,
+    "instruments_text": "Vl. solo, 2x Vl., Vla., Vc., Kb. ",
+    "instruments": [
+      "Violine",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Fantasie",
+    "type": "1 Stück",
+    "date": 2023,
+    "instruments_text": "Pos., Org.",
+    "instruments": [
+      "Trompete"
+    ]
+  },
+  {
+    "name": "2. Streichquartett",
+    "type": "3 Sätze",
+    "date": 2005,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "9 Kleine Klavierstücke",
+    "type": "9 Stücke",
+    "date": 2005,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Kleinigkeiten",
+    "type": "25 Stücke",
+    "date": 2005,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Oper \"Erik Jan Hanussen\" v. Th. Hanisch",
+    "type": "",
+    "date": 2005,
+    "instruments_text": "Sänger(innen), Chor, Picc., 2 Fl., 2 Ob., Englhrn., 2 Klar., Bklar., 2 Fag., Kfag., 2 Trp., 3 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Gesang",
+      "Chor",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Orgelfantasie II  ",
+    "type": "1 Satz",
+    "date": 2005,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "Sonatine für Trompete und Klavier",
+    "type": "3 Sätze",
+    "date": 2005,
+    "instruments_text": "Trp., Klav.",
+    "instruments": [
+      "Trompete",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Von A bis K",
+    "type": "11 Stücke",
+    "date": 2005,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "F 12 M *",
+    "type": "1 Satz",
+    "date": 2007,
+    "instruments_text": "Ssax., Asax., Klar., Bklar., Hrn, Bt., Klav., 2 Vl.,  Vla.,  Vc,. Kb. ",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2006,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Kleine Suite *",
+    "type": "5 Sätze",
+    "date": 2007,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Fag.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Präludium und Fuge",
+    "type": "2 Stücke",
+    "date": 2006,
+    "instruments_text": "Klav. für die linke Hand alleine",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Sommerspiele 2006",
+    "type": "15 Stücke",
+    "date": 2006,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "1. Cellosonate ",
+    "type": "4 Sätze",
+    "date": 2006,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4 Orchesterstücke",
+    "type": "4 Sätze",
+    "date": 2007,
+    "instruments_text": "2 Fl,. 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Pauk.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott"
+    ]
+  },
+  {
+    "name": "1. Mozart-Variationen",
+    "type": "20 Var.+ Fin.",
+    "date": 2008,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Hasleiten-Suite",
+    "type": "12 Stücke",
+    "date": 2008,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Schwingungen",
+    "type": "7 Stücke",
+    "date": 2008,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Haydn-Fantasie",
+    "type": "1 Satz",
+    "date": 2008,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Nachdenklichkeiten",
+    "type": "7 Stücke",
+    "date": 2008,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Sonatine *",
+    "type": "4 Sätze",
+    "date": 2009,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2 Taiwanesische Lieder",
+    "type": "2 Lieder",
+    "date": 2009,
+    "instruments_text": "Ges., Klar., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Varia 2009",
+    "type": "35 Var.+ Fuge",
+    "date": 2009,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Streichquartett",
+    "type": "3 Sätze",
+    "date": 2009,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Sonatine 2009",
+    "type": "3 Sätze",
+    "date": 2009,
+    "instruments_text": "Tbfl., oder Sbfl., Klav.",
+    "instruments": [
+      "Tenorblockflöte",
+      "Sopranblockflöte",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Sonate",
+    "type": "3 Sätze",
+    "date": 2010,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2010,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Klavier zu 4 Händen",
+    "type": "2 Stücke",
+    "date": 2023,
+    "instruments_text": "Klav. 4h.",
+    "instruments": [
+      "Horn"
+    ]
+  },
+  {
+    "name": "3. Klaviertrio",
+    "type": "3 Sätze",
+    "date": 2010,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Caprissen",
+    "type": "12 Stücke",
+    "date": 2010,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Doppelquintett *",
+    "type": "3 Sätze",
+    "date": 2010,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Fag., 2 Vl., Vla., Vc., Kb. ",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass"
+    ]
+  },
+  {
+    "name": "Klangbilder",
+    "type": "7 Stücke",
+    "date": 2010,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Sonatine *",
+    "type": "3 Sätze",
+    "date": 2010,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Suite",
+    "type": "3 Sätze",
+    "date": 2010,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Duette",
+    "type": "4 Stücke",
+    "date": 2023,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Violinsonate",
+    "type": "3 Sätze",
+    "date": 2011,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klarinettensonate",
+    "type": "3 Sätze",
+    "date": 2011,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Stücke für Klavier",
+    "type": "3 Stücke",
+    "date": 2011,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Variationen 2011",
+    "type": "42 Var.",
+    "date": 2011,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klaviertrio",
+    "type": "3 Sätze",
+    "date": 2011,
+    "instruments_text": "Fl., Fag., Klav.",
+    "instruments": [
+      "Flöte",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Sommer 2011",
+    "type": "12 Stücke",
+    "date": 2011,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klavierkonzert",
+    "type": "3 Sätze",
+    "date": 2012,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc. Kb.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "1. Klavierquartett",
+    "type": "3 Sätze",
+    "date": 2012,
+    "instruments_text": "Vl., Klar., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Klarinette",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Klavierquintett",
+    "type": "3 Sätze",
+    "date": 2012,
+    "instruments_text": "2 Vl., Vla.,Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Sonatine",
+    "type": "3 Sätze",
+    "date": 2012,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Caprissen",
+    "type": "5 Stücke",
+    "date": 2012,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orchestervariationen ",
+    "type": "15 Varia.",
+    "date": 2012,
+    "instruments_text": "Picc., 2 Fl., 2 Ob., Englhrn., 2 Klar., Bklar., 2 Fag., Kfag., 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Sommer 2012",
+    "type": "15 Stücke",
+    "date": 2012,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Sonatine",
+    "type": "4 Sätze",
+    "date": 2012,
+    "instruments_text": "Fag., Klav.",
+    "instruments": [
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Sätze für Trompete und Klavier",
+    "type": "3 Sätze",
+    "date": 2013,
+    "instruments_text": "Trp., Klav.",
+    "instruments": [
+      "Trompete",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Orchesterstücke 2013",
+    "type": "4 Stücke",
+    "date": 2013,
+    "instruments_text": "Picc. 2 Fl., Ob., Englhrn., Es Klar., 2 Klar., Bklar., 2 Fag., Kfag., 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Concerto grosso",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "2x Vl. Solo, Vla. Solo, Vc. Solo, Kb. Solo, 2 Hrn., 2x Vl., Vla. Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Orchester",
+      "Horn",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Divertimento *",
+    "type": "6 Sätze",
+    "date": 2013,
+    "instruments_text": "Trp., Hrn., Pos., Bt., 2x Vl., Vla., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Streicher",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "1. Doppelkonzert",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "Violine solo, Klavier solo, 2 Hrn., 2x Vl., Vla., Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Violine",
+      "Klavier",
+      "Horn",
+      "Streicher",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Konzert für Flöte und kleines Orchester",
+    "type": "3 Sätze",
+    "date": 2013,
+    "instruments_text": "Flöte solo, 2 Hrn., 2x Vl., Vla., Vc., Kb., Klav. Pauk.",
+    "instruments": [
+      "Flöte",
+      "Horn",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Konzert für Horn und kleines Orchester *",
+    "type": "3 Sätze",
+    "date": 2013,
+    "instruments_text": "Horn solo, 2x Vl., Vla., Vc., Kb., Klav., Gl., Pauk., Schz.",
+    "instruments": [
+      "Horn",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Glocken",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Musik I ",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "2x Vi., Via., Vc., Kb., Klav., Glsp., Pauk., Schz.",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Musik II ",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "Vi. solo, 2x Vl., Vla., Vc., Kb., Klav., Glsp., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Musik III ",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "2x Vi., Via., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Musik IV",
+    "type": "4. Sätze",
+    "date": 2013,
+    "instruments_text": "Fl., Ob., Klar., Fag., 2 Hrn., 2x Vl., Vla., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Streicher",
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Horn",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Musik V",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "Ob., Fag., 2 Hrn., 2x Vl., Vla., Vc., Kb., Klav., Pauk. ",
+    "instruments": [
+      "Streicher",
+      "Horn",
+      "Oboe",
+      "Fagott",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Sonate für Streicher und Pauken",
+    "type": "4 Sätze",
+    "date": 2013,
+    "instruments_text": "2x Vl., Vla, Vc., Kb., Pauk.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "1. Trompetenkonzert",
+    "type": "3 Sätze",
+    "date": 2014,
+    "instruments_text": "Trompete solo, 2 Hrn., Bt., 2x Vl., Vla., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Basstuba",
+      "Pauken",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "2 Klavierstücke",
+    "type": "2 Stücke",
+    "date": 2014,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klavierquartett ",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "Vl., Klar., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Klarinette",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Violinsonate",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik VI",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "6x Vl., 3x Vla., 3x Vc., 3x Kb., Klav., Pauk.",
+    "instruments": [
+      "Horn",
+      "Schlagzeug",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Musik VII",
+    "type": "3 Sätze",
+    "date": 2014,
+    "instruments_text": "Trp., 2x Vl., Vla., Vc., Kb., Klav., Xyl., Pauk., Schz.,",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Musik VIII",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., 2x Vl., Vla., Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Musik IX",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "2 Hrn., 2x Vl., Vla., Vc., Kb., Klav., Glsp., Gl., Pauk., Schz.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Trompete",
+      "Horn",
+      "Klavier",
+      "Schlagzeug",
+      "Streicher",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik X",
+    "type": "4 Sätze",
+    "date": 2014,
+    "instruments_text": "Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc., Kb., Klav., Glsp., Gl., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Schlagzeug",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Violasonate",
+    "type": "3 Sätze",
+    "date": 2014,
+    "instruments_text": "Vla., Klav.",
+    "instruments": [
+      "Viola",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "2 Vl., Vla., Vc., Kb., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "Klavier solo, 2 Fl., Ob., Englhrn., 2 Klar., Fag., Kfag., Trp., 2 Hrn., Pos., Bt., 2x Vl., Vla., Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4 Jahreszeiten (Herbst, Winter)",
+    "type": "2 x 4 Sätze",
+    "date": 2015,
+    "instruments_text": "Fl., Ob., Klar., Fag., Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc., Kb., Klav., Glsp., Gl., Vib., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5 + 1 + 5 *",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "Fl., Ob. Klar., Hrn, Fag., Klav., 2 Vl., Vla., Vc., Kb.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5. Klaviertrio ",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "Vl., Klar., Klav.",
+    "instruments": [
+      "Violine",
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XI",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "Fl., Ob. Kla., Fag., 2 Hrn.,  2x Vl., Vla., Vc., Kb. Klav., Gl., Pauk., Schz. ",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XII",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "Ob., Fag., 2 Hrn, 2x Vl., Vla., Vc., Kb., Klav., Xyl., Pauk.",
+    "instruments": [
+      "Oboe",
+      "Fagott",
+      "Horn",
+      "Xylophon",
+      "Pauken",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Trauermusik für Ray * + Stp.",
+    "type": "4 Sätze",
+    "date": 2015,
+    "instruments_text": "4 Hrn, 2x Vl., Vla., Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Horn",
+      "Schlagzeug",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "1. Violinkonzert",
+    "type": "3 Sätze",
+    "date": 2016,
+    "instruments_text": "Violine solo, Fl., Ob., Kla., Fag., 2 Hör., 2x Vl., Vla., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "2 Orchsterfantasien",
+    "type": "2 Stück",
+    "date": 2016,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Klav., Glsp., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "2. Klaviersextett *",
+    "type": "4 Sätze",
+    "date": 2016,
+    "instruments_text": "Hrn., 2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Horn",
+      "Streicher",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klarinettensonate",
+    "type": "3 Sätze",
+    "date": 2016,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Klaviersextett *",
+    "type": "4 Sätze",
+    "date": 2016,
+    "instruments_text": "Fl., Ob., Klar., Hrn, Fag., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Jahreszeiten (Frühling, Sommer)",
+    "type": "2 x 4 Sätze",
+    "date": 2016,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc., Kb., Klav., Glsp., Pauk., Schlz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "6. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2016,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2016,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klavierstücke für Frau Ueba",
+    "type": "12 Stücke",
+    "date": 2016,
+    "instruments_text": "Klav.,",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XIII",
+    "type": "4 Sätze",
+    "date": 2016,
+    "instruments_text": "Trp., 2x Vl., Vla. Vc., Kb., Klav., Xyl., Gl., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Schlagzeug",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Orgelfantasie III",
+    "type": "1 Stück",
+    "date": 2016,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "Zerrbilder",
+    "type": "4 Stücke",
+    "date": 2016,
+    "instruments_text": "4x Vl., 4x Vla., 4x Vc., 4x Kb., Klav., Glsp., Gl., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Streicher",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "10. Klaviertrio ",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Cellosonate",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klaviersonate",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Trompetenkonzert",
+    "type": "3 Sätze",
+    "date": 2017,
+    "instruments_text": "Trompete solo, 2 Hrn., Bt., 2x Vl., Vla., Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Basstuba",
+      "Pauken",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "3. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Vl., Vla., Vc., Klav.,",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier",
+      "Viola"
+    ]
+  },
+  {
+    "name": "3. Klarinettensonate ",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klavierquartett Suite",
+    "type": "12 Sätze",
+    "date": 2017,
+    "instruments_text": "Asax., Tsax., Kb., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Tenorsaxophon",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klaviervariationen",
+    "type": "50 Var.+ Fuge",
+    "date": 2017,
+    "instruments_text": "Klav.,",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 + 1 + 5 *",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Fl., Ob. Kla., Hrn., Fag., Klav., 2 Vl., Vla., Vc., Kb.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5. Klavierquintett *",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Vl., Klar., Hrn., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Klarinette",
+      "Horn",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7 Miniaturen für Blockflötenquintett",
+    "type": "7 Sätze",
+    "date": 2017,
+    "instruments_text": "Sbfl., Abfl., Tbfl., Bbfl., Gbbfl.",
+    "instruments": [
+      "Blockflöte"
+    ]
+  },
+  {
+    "name": "8. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Ob., Fag. Klav.",
+    "instruments": [
+      "Oboe",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "9 Einzugsmärsche",
+    "type": "9 Stücke",
+    "date": 2017,
+    "instruments_text": "Picc., 2 Fl., 2 Ob., Englhrn., 2 Klar., Bklar., 2 Fag., Kfag. 2 Tromp., 2 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "9. Klaviertrio *",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "2 Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Blechbläserseptett *",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba"
+    ]
+  },
+  {
+    "name": "Musik XIV",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "2 Ob., 2 Fag., 4 Hrn., 2x Vl., Vla., Vc., Kb., Klav., Pauk.,",
+    "instruments": [
+      "Oboe",
+      "Fagott",
+      "Horn",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Musik XV",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Fl., Ob. Kla., Fag., Hrn., 2x Vl., Vla., Vc., Kb. Klav., Glsp., Gl., Xyl., Pauk., Schz. ",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Horn",
+      "Schlagzeug",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Musik XVI",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "2 Hrn.,Pauken, 2x Vl., Vla., Vc., Kb., 2x Vl., Vla., Vc., Kb., Klav., Pauk.,",
+    "instruments": [
+      "Horn",
+      "Pauken",
+      "Klavier",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "1. Hornsonate",
+    "type": "3 Sätze",
+    "date": 2017,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Trauermusik *",
+    "type": "1 Satz",
+    "date": 2017,
+    "instruments_text": "Trp., 2 Hrn., Pos. Bt., 2x Vl., Vla., Vc., Kb., Pauk.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Pauken",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "Tripelkonzert",
+    "type": "4 Sätze",
+    "date": 2017,
+    "instruments_text": "Violine solo, Violoncello solo, Klavier solo, 2 Hrn., 2x Vl., Vla., Vc., Kb., Xyl., Pauk.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier",
+      "Horn",
+      "Xylophon",
+      "Pauken",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "11. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12 Kleine Klavierstücke",
+    "type": "12 Stücke",
+    "date": 2018,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12. Klaviertrio",
+    "type": "5 Sätze",
+    "date": 2019,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klarinettensonate",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "2 Vl., Va., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "5 + 1 + 5 *",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Fag., Klav., 2 Vl., Vla., Vc., Kb.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5. Sonatine",
+    "type": "3 Sätze",
+    "date": 2018,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6 Meditationen",
+    "type": "6 Sätze",
+    "date": 2018,
+    "instruments_text": "Hrn., 4x Vl., Vla., 2x Vc., 2x Kb., Gl.",
+    "instruments": [
+      "Orchester",
+      "Horn",
+      "Glocken"
+    ]
+  },
+  {
+    "name": "8 Kleine Stücke für 4 Hörner *",
+    "type": "8 Stücke",
+    "date": 2018,
+    "instruments_text": "4 Hrn.,",
+    "instruments": [
+      "Horn"
+    ]
+  },
+  {
+    "name": "2. Doppelkonzert",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Violine solo, Viola solo, 2x Vl., Vloa., Vc., Kb., Klav., Glsp., Xyl., Vib., Schz.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Streicher",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Fantasie",
+    "type": "1 Stück",
+    "date": 2018,
+    "instruments_text": "Fag., Klav.",
+    "instruments": [
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere I",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klarinettenkonzert",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Klarinette solo 2 Hrn., Fag., 2x Vl., Vla., Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Klarinette",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Konzert für 2 Klaviere und Orchester",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "2 Klaviere solo, Picc. 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., Pos., Bt., 2x Vl., Vla., Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XVII",
+    "type": "4 Sätze",
+    "date": 2018,
+    "instruments_text": "Trp., 2 Hrn., Pos., Bt. 2x Vl., Vla, Vc., Kb. Klav. Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Passacaglia",
+    "type": "1 Stück",
+    "date": 2018,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Sonatine *",
+    "type": "3 Sätze",
+    "date": 2018,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Toccaten",
+    "type": "7 Stücke",
+    "date": 2018,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Klaviernonett *",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Ob., Klar., Hrn., Fag., 2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "13. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "14. Klaviertrio",
+    "type": "5 Sätze",
+    "date": 2019,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "15. Klaviertrio",
+    "type": "6 Sätze",
+    "date": 2019,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klaviernonett *",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Ob., Klar., Hrn., Fag., 2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Klavierseptett *",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Ob., Hrn., Fag., Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Oboe",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Klavier solo, Fl., Ob., Klar., Fag., Trp., 2 Hrn., Pos., Bt., 2x Vl., Vla., Vc., Kb., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., Vla., Vc., Kb.,  Xyl., Gl., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4. Violinsonate",
+    "type": "3 Sätze",
+    "date": 2019,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7 Klavierstücke für Ursula",
+    "type": "7 Stücke",
+    "date": 2019,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7. Klavierquintett *",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Klar., Hrn., Vl., Vc., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Horn",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "8. Klavierquintett *",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Klar., Hrn., Vl., Vc., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Horn",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "9 Klavierstücke für 4 Hände",
+    "type": "9 Stücke",
+    "date": 2019,
+    "instruments_text": "Klav. 4h.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Harfenquintett",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "Hrf, 2 Vl., Vla., Vc.",
+    "instruments": [
+      "Harfe",
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Konzert für 2 Violinen und Orchester",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "2 Violinen solo, Fl., Ob., Klar., Fag., 2 Hrn., 2x Vl., Vla., Vc. Kb., Klav. Pauk.",
+    "instruments": [
+      "Violine",
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XIX",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "2 Tromp., 3 Hörn., 2 Pos., Bt., 3x Vl., 3x Vla., 3x Vc., 2x Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XVIII",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "4 Hrn, 2x Vl., Vla., Vc., Kb., Hrf., Pauk.",
+    "instruments": [
+      "Horn",
+      "Streicher",
+      "Harfe",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Streichseptett",
+    "type": "4 Sätze",
+    "date": 2019,
+    "instruments_text": "2 Vl., 2 Vla., 2 Vc., Kb.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass"
+    ]
+  },
+  {
+    "name": "Trauermusik für Heinz *",
+    "type": "1 Satz",
+    "date": 2019,
+    "instruments_text": "2 Hrn., Bt., 2x Vl., Vla., Vc., Kb., Vl. Solo, Klav..",
+    "instruments": [
+      "Horn",
+      "Klavier",
+      "Violine",
+      "Streicher"
+    ]
+  },
+  {
+    "name": "10. Klavierqintett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Vl., Vla., Vc.,Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12 Klavierstücke",
+    "type": "12 Stücke",
+    "date": 2020,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "16. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "17. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "18. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Asax., Kb., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "19. Klaviertrio",
+    "type": "5 Sätze",
+    "date": 2020,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 x 3 + 1 *",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Ob., Klar., Fag., Trp., Hrn., Pos., Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Cellosonate",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Klaviernonett *",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Viol., Vla., Vc., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Vl., 2 Vla., 2 Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 + 2 *",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Trp., 2 Hrn., Pos., Bt.,  2 Klav.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Kfag., 2 Trp.,  2 Hrn., 2 Pos., Bt., Pauk., Schz. ",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Vl., Klar., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Klarinette",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "6 Fantasiestücke",
+    "type": "6 Stücke",
+    "date": 2020,
+    "instruments_text": "Org., Trp.",
+    "instruments": [
+      "Orgel",
+      "Trompete"
+    ]
+  },
+  {
+    "name": "6. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Klavier solo, Trp., 2 Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb. Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "7. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Klavier solo, Trp., 2 Hrn., Pos., Bt., 3x Vl., 3x Vla., 3x Vc., 2x Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "9. Klavierqintett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Cellokonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Violoncello solo, Trp., 2 Hrn., Pos., 2x Vl., Vla., Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Cello",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Violine",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Celloquartett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "4 Vc.,",
+    "instruments": [
+      "Cello"
+    ]
+  },
+  {
+    "name": "3. Doppelkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Violoncelli solo, 2 Hrn., 2x Viol., Vla., Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Cello",
+      "Horn",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Ereignisse",
+    "type": "4 Stücke",
+    "date": 2020,
+    "instruments_text": "4x Vl., 4x Vla., 4x Vc., 4x Kb., Klav., Xyl., Glsp., Gl., Pauk., Schz.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere II",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "GAGAGEs",
+    "type": "6 Stücke",
+    "date": 2020,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klavieroktett",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Fl., Klar., Fag., Vl., Vla., Vc., Xyl., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klarinette",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Xylophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XX",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 6x Vl., 3x Vla., 3x Vc., 3x Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XXI",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Trp., 2 Hrn., Pos., Bt., 3x Vl., 3x Vla., 3x Vc., 3x Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XXII",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "2x Vl., 2x Vla., 2x Vc., 2x Kb., 2 Klav., Pauk. ",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Quadrupelkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Violine solo, Viola solo, Violoncello solo, Klavier solo, 4x Vl., 2x Vla., 2x Vc., 2x Kb., Pauk.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier",
+      "Streicher",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Xylophonkonzert",
+    "type": "4 Sätze",
+    "date": 2020,
+    "instruments_text": "Xylophon solo, Fl., Ob., Klar., Fag., 2 Hrn., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Glsp., Gl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "10. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2 Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "11. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Violinkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Violine solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., Pos., Bt., 2x Vl., 2x Vla., VC., Kb., Klav., Xyl., Pauk., Schlz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "20. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "21. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "22. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "23. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klaviernonett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Fl., Ob., Klar., Fag., Vl., Vla., Vc., Kb., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Vl., 2 Vla., 2 Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Klaviersextett *",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Fag., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Violoncellosonate",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 + 3 + 1",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Fl., Ob., Klar., Hrn., Fag., Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 Duette",
+    "type": "5 Stücke",
+    "date": 2021,
+    "instruments_text": "Fl., oder Sbf., Vc.",
+    "instruments": [
+      "Flöte",
+      "Cello"
+    ]
+  },
+  {
+    "name": "5 Stücke für 2 Pauker",
+    "type": "5 Stücke",
+    "date": 2021,
+    "instruments_text": "Pauk.",
+    "instruments": [
+      "Pauken"
+    ]
+  },
+  {
+    "name": "5. Violinsonate",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., Vl., Kb., Klav.",
+    "instruments": [
+      "Trompete",
+      "Violine",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "8. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., 3x Vl., 3x Vla., 2x VC., 2 Kb., Pauk. Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "9. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2 Vla., Vc.,  Kb., Pauk. Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Blechbläsersextett *",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Trp., 2 Hrn., Pos. Bt.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere III",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere IV",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Blockflöte und Klavier",
+    "type": "7 Stücke",
+    "date": 2021,
+    "instruments_text": "Bfl., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klavier 4-händig",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Klav. 4h.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orgelnonett *",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos. Bt., Org., Pauk.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Orgel",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Musik XXIII",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt. 2x Vl., 2x Vla., 2x Vc., 2x Kb., 2 Klav., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXIV",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., 2 Hrn., 2 Pos., Bt., 3x Vl., 3x Vla., 3x Vc., 2x Kb. Klav., Pauk.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXIX",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., Hrn, Pos., Bt., 3x Vl., 3x Vla., 3x Vc., 2x Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXV",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., Pos., 2x Vl., 2x Vla., 2x Vc., 2x Kb. 2 Klav., Pauk. ",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XXVI",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Fl., 2 Ob., 1 Klar., 2 Fag., Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXVII",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., 2 Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXVIII",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trp., 3x Vl., 3x Vla., 3x Vc., 2x Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Orgelkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Orgel solo, Trp., 2 Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., 2x Kb. Pauk.",
+    "instruments": [
+      "Orgel",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Quadrupelkonzert * + Stp.",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Trompete solo, Horn solo, Posaune solo, Basstuba solo, 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Streichsextett",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "2 Vl., 2 Vla., 2 Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Tripelkonzert",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Violine solo, Violoncello solo, Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Hrn., 2x Vl., Vla., 2x Vc., Kb., Pauk.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Variationen und Fuge 2021 V",
+    "type": "1 Satz",
+    "date": 2021,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXX",
+    "type": "4 Sätze",
+    "date": 2021,
+    "instruments_text": "Picc., 2 Fl., 2 Ob., Englhrn., 2 Klar. Bklar. 2 Fag., Kfag., 3x Viol., 3x Violen, 3x Cellos, Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orgelseptett *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Org., 2 Trp., 2 Hrn., Pos., Bt.",
+    "instruments": [
+      "Orgel",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba"
+    ]
+  },
+  {
+    "name": "24. Klaviertrio  ",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Vl. Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere VI",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Konzert für 4 Trompeten Orchester",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "4 Trompeten solo, 2x Vl. 2x Vla., 2x Vc., Kb., Klav. Pauk.",
+    "instruments": [
+      "Trompete",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauken",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "12. Klavierquintett *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klar., Hrn., Vl., Vc., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Horn",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Orgelkonzert   „Fast ein Requiem“ * + Stp.",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Orgel solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb. Pauk., Schz.",
+    "instruments": [
+      "Orgel",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Musik XXXI",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Violinen solo, Viola solo, Violoncello solo, 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz. ",
+    "instruments": [
+      "Orchester",
+      "Klavier",
+      "Violine"
+    ]
+  },
+  {
+    "name": "Orgelvariationen",
+    "type": "20 Var.",
+    "date": 2022,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "5. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klar., 2 Vl., Vla, Vc., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7 Miniaturen",
+    "type": "7 Stücke",
+    "date": 2022,
+    "instruments_text": "Fl., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "11. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "25. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 + 5 + 1 *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Fl., Ob., Klar.,  Fag., Hrn., 2 Vl., Vla., Vc., Kb., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Orgelkonzert",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Orgel solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb. Pauk., Schz.",
+    "instruments": [
+      "Orgel",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Klaviersonate ",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7 gegen 2 *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 2 Klav.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Tuba",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXII",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXIII ",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos. Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Orchester",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXIV",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Trp., 2x Vl., 2x Vla., 2x Vc., Kb. Klav., Xyl., Gl., Schz.",
+    "instruments": [
+      "Trompete",
+      "Klavier",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Schlagzeug",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Ob., Klar., Fag., Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Orgel solo",
+    "type": "5 Stücke",
+    "date": 2022,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "Lied",
+    "type": "1 Lied",
+    "date": 2022,
+    "instruments_text": "Ges. Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "8. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "7. Klavierquartett *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Vl. Vc., Hrn., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klavier solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Ballettmusik",
+    "type": "26 Stücke",
+    "date": 2022,
+    "instruments_text": "Picc., 2 Fl., 2 Ob., 2 Klar., Bklar., 2 Fag., Kfag. 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Xyl., Gl., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Hell/Dunkel",
+    "type": "20 Stücke",
+    "date": 2022,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Cembalokonzert",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Cembalo solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Hrn., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk.",
+    "instruments": [
+      "Cembalo",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4  + 1 *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "4 Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5. Violoncellosonate",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXV",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Trp., 2 Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., 2x Kb. Klav., Gl., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "3+3+2+1",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Trp., Hrn., Pos., Vl., Vla, Vc., Klav. Gl., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Viola",
+      "Violine",
+      "Cello",
+      "Klavier",
+      "Pauken",
+      "Schlagzeug",
+      "Glocken"
+    ]
+  },
+  {
+    "name": "2. Hornsonate *",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Violinkonzert",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Violine solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Violone",
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Klavierstücke ",
+    "type": "5 Stücke",
+    "date": 2022,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5. Klarinettensonate",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Vl., 2 Vla., Vc., Kb., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "26. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Fl., Hrn., Klav.",
+    "instruments": [
+      "Flöte",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "27. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Ob., Fag., Klav.",
+    "instruments": [
+      "Oboe",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Streichquintett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Vl, 2 Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "Sonate für Orgel und Trompete",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "Trp., Org.",
+    "instruments": [
+      "Trompete",
+      "Orgel"
+    ]
+  },
+  {
+    "name": "Konzert für 4 Hörner und Orchester * + Stp.*",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "4 Hörner solo., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk. ",
+    "instruments": [
+      "Horn",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "9. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2022,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "13. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Klavier solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere ",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "13. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Viola",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orgeltrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Trp., Pos., Org.",
+    "instruments": [
+      "Trompete",
+      "Posaune",
+      "Orgel"
+    ]
+  },
+  {
+    "name": "4 Hände, 1 Klavier",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Kleine Duos",
+    "type": "3 Stücke",
+    "date": 2023,
+    "instruments_text": "Fl., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3 Kleine Stücke",
+    "type": "3 Stücke",
+    "date": 2023,
+    "instruments_text": "Ob., Klav.",
+    "instruments": [
+      "Oboe",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Duette",
+    "type": "4 Stücke",
+    "date": 2023,
+    "instruments_text": "Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Fantasie",
+    "type": "1 Stück",
+    "date": 2023,
+    "instruments_text": "Pos., Org.",
+    "instruments": [
+      "Posaune",
+      "Orgel"
+    ]
+  },
+  {
+    "name": "1. Sonate für Viola und Klavier",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Vla., Klav.",
+    "instruments": [
+      "Viola",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXVI",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Xyl., Pauk.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Xylophon",
+      "Pauken",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "28. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4+1",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "4 Vci., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Fl., Ob. Klar., Hrn., Fag., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "14. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Vio., Vla., 2 Vc., Klav. ",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Orgelkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Orgel solo, 2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk.",
+    "instruments": [
+      "Orgel",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "14. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Klavier solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., ",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "4. Violinkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Violine solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., Kfag., Vl., Vla., Vc., Kb., Klav., Xyl., Pauk.",
+    "instruments": [
+      "Violine",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "5 Jagdlieder *",
+    "type": "5 Lieder",
+    "date": 2023,
+    "instruments_text": "Ges. Hrn., Klav.",
+    "instruments": [
+      "Gesang",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "15. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Ob., 2 Hrn. Klav.",
+    "instruments": [
+      "Oboe",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "29. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Fl., Hrn., Klav.",
+    "instruments": [
+      "Flöte",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "10. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violone",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "30. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXVII",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., 2 Klav., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "7. Klaviersextett",
+    "type": "5 Sätze",
+    "date": 2023,
+    "instruments_text": "Fl., Klar., Fag., Vl., Vc., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klarinette",
+      "Fagott",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Hallo, Ihr Sieben",
+    "type": "7 Stücke",
+    "date": 2023,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "15. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Klavier solo, 2 Fl,. 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "Für Orgel und Schlagzeug",
+    "type": "9 Stücke",
+    "date": 2023,
+    "instruments_text": "Org., Schz. (3 Spieler)",
+    "instruments": [
+      "Orgel",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Noch mal 7",
+    "type": "7 Stücke",
+    "date": 2023,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Altsaxophon und Klavier",
+    "type": "5 Stücke",
+    "date": 2023,
+    "instruments_text": "Asax., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXVIII",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "8. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Vl, Vla., Vc., Hrn., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "31. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Klar., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XXXIX",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Trom., 3x Vl., 3x Via., 3x Vc., 2x Kb., Klav., Xyl., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Xylophon",
+      "Pauken",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Fantasie für 2 Klaviere",
+    "type": "1 Stück",
+    "date": 2023,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XL",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "16. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Klavier solo, 2 Fl,. 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn. 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "9. Klaviersextett",
+    "type": "3 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Vl, Vla., Vc., Hrn., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "32. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Tromp., Pos., Klav.",
+    "instruments": [
+      "Trompete",
+      "Posaune",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Sonate für Basstuba und Klavier",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "Bt., Klav.",
+    "instruments": [
+      "Basstuba",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "11. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2023,
+    "instruments_text": "2 Vl, Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "9 Alte Klavierstücke",
+    "type": "9 Stücke",
+    "date": 2024,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "33. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl., Ob., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Blechbläser, Orgel und Schlagzeug",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "2 Trp., 2 Hrn. 2 Pos., Bt., Org., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Orgel",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "34. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "2 Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5.Orgelkonzert",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Orgel solo, 2 Tromp., 2 Hörn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Schz.",
+    "instruments": [
+      "Orgel",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Musik XLI",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Schlagzeug",
+      "Klavier",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "Sonate für Xylophon und Klavier",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Xyl., Klav.",
+    "instruments": [
+      "Xylophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "7. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Ob., Hrn., Fag., Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Oboe",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Tripelkonzert",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Trompete solo. Horn in F solo, Posaune solo, 2x Vl., 2x Vla., 2x Vc., 2 Kb. Klav., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Viola",
+      "Violine",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Schlagzeug",
+      "Pauken"
+    ]
+  },
+  {
+    "name": "16. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 gegen 5",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl., Ob., Kla., Hrn., Fag., 2x Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klavier",
+      "Horn",
+      "Fagott",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "35. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl., Hrn., Klav.",
+    "instruments": [
+      "Flöte",
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XLII",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "3x Vl., 3x Vla., 3x Vc., Klav., Schz.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "36. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl., Bt., Klav.",
+    "instruments": [
+      "Flöte",
+      "Basstuba",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "10. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl. Ob., B-Kla., Hrn., Fg., Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Horn",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Orchestersuite aus der Kinderoper  „Die Schlüsselblume“",
+    "type": "9 Stücke",
+    "date": 2024,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., 2x Vl., Vla., Vc.,Kb., Pauk., Schz.",
+    "instruments": [
+      "Orchester"
+    ]
+  },
+  {
+    "name": "37. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Fl., Klar., Klav.",
+    "instruments": [
+      "Flöte",
+      "Klarinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "38. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Alt-Sax., Kb., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "17. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Klavier solo 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Orchester"
+    ]
+  },
+  {
+    "name": "17. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "4 Vc., Klav.",
+    "instruments": [
+      "Klavier",
+      "Cello"
+    ]
+  },
+  {
+    "name": "3 Orgelstücke",
+    "type": "3 Stücke",
+    "date": 2024,
+    "instruments_text": "Org.",
+    "instruments": [
+      "Orgel"
+    ]
+  },
+  {
+    "name": "2. Flötenkonzert",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Flöte solo, 2x Vl., 2x Vla., 2x Vc., Kb., Klav. Schz.",
+    "instruments": [
+      "Flöte",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "7 Duos",
+    "type": "7 Stücke",
+    "date": 2024,
+    "instruments_text": "Alt Sax., Klav.",
+    "instruments": [
+      "Altsaxophon",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "9 Kleine Häppchen",
+    "type": "9 Stücke",
+    "date": 2024,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4. Doppelkonzert",
+    "type": "4 Sätze",
+    "date": 2024,
+    "instruments_text": "Violine solo, Violoncello solo, 2 Fl., 2 Ob., 2 Klar., 2 Fag., K. Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., Klav., Schz.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere VII",
+    "type": "5 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "12. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Vl., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "16. Klaviervariationen für Ursula",
+    "type": "16 Variationen",
+    "date": 2025,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "39. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vi., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "2. Cellokonzert",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Cello solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Schz.",
+    "instruments": [
+      "Cello",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Violine",
+      "Basstuba",
+      "Viola",
+      "Kontrabass",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "11. Klaviersextett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Ob., Fag., Hrn., Vl. Vc. Klav.",
+    "instruments": [
+      "Oboe",
+      "Fagott",
+      "Horn",
+      "Vioine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klaviervariationen nach dem 11. Klaviersextett 3. Satz",
+    "type": "7 Variationen",
+    "date": 2025,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Orgelkonzert",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Orgel solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Schz.",
+    "instruments": [
+      "Orgel",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "8. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Hrn., Vl., Vc., Klav.",
+    "instruments": [
+      "Horn",
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XLIII",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Fl., 2 Ob., 2 Klar., B. Klar., 2 Fag., 2 Trp., 2 Hrn., 2 Pos., Bt., Klav., Schz.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "40. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vl., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Violoncellosonate",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vc., Klav.",
+    "instruments": [
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5+1",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Trp., 2x Hör., Pos., Bt., Org.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Orgel"
+    ]
+  },
+  {
+    "name": "7. Klavierseptett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "A Klar., Fag., Trom., Pos., Vl., Kb., Klav.",
+    "instruments": [
+      "Klarinette",
+      "Fagott",
+      "Trompete",
+      "Posaune",
+      "Violine",
+      "Bontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "6. Violinsonate",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vl., Klav.",
+    "instruments": [
+      "Violine",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "18. Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Trp., 2x Hrn., Pos., Klav.,",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "1. Trompetensonate",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Trp., Klav., ",
+    "instruments": [
+      "Trompete",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XLIV",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Trp., 2x Vl., 2x Vla., 2x Vc., Kb., Klav.",
+    "instruments": [
+      "Trompete",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "41. Klaviertrio ",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Klar., Klav.",
+    "instruments": [
+      "Klatinette",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5. Doppelkonzert",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Klaviere solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Viloine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Pauke",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Sonate für Altblockflöte und Klavier",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Alt Bfl., Klav.",
+    "instruments": [
+      "Altblockflöte",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Geburtstagsständchen für Herbert",
+    "type": "1 Satz",
+    "date": 2025,
+    "instruments_text": "Trp., Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb. Klav., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauke",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "42. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Vl., Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "9 Klangbilder I",
+    "type": "9 Stücke",
+    "date": 2025,
+    "instruments_text": "2 Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für Klavier 4-händig",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Für 2 Klaviere VIII",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "13. Streichquartett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "2 Vi., Vla., Vc.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello"
+    ]
+  },
+  {
+    "name": "7 Fantasiestücke",
+    "type": "7 Stücke",
+    "date": 2025,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "9. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Was er ist ",
+    "type": "1 Lied",
+    "date": 2025,
+    "instruments_text": "Ges., Klav.",
+    "instruments": [
+      "Gesang",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XLV",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Trp., Hrn., Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Pauk., Schz.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Pauke",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "2. Sonate für Viola und Klavier",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vla., Klav.",
+    "instruments": [
+      "Viola",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klaviertrio+Streichorchester",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vl., Vc., Klav. 2X Vl., 2x Vla., 2x Vc., Kb.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier",
+      "Viola",
+      "Kontrabass"
+    ]
+  },
+  {
+    "name": "10. Klavierquartett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vl., Vla., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Viola",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Klangbilder II",
+    "type": "9 Stücke",
+    "date": 2025,
+    "instruments_text": "Fl., Ob., Klar., Fag. Klav.",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "5 Kleine Stücke",
+    "type": "5 Stücke",
+    "date": 2025,
+    "instruments_text": "Git.",
+    "instruments": [
+      "Gitarre"
+    ]
+  },
+  {
+    "name": "Klangbilder III",
+    "type": "9 Stücke",
+    "date": 2025,
+    "instruments_text": "Trom., Hrn., Pos., Bt., Klav.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "4 Vierstimmige Kanons",
+    "type": "4 Stücke",
+    "date": 2025,
+    "instruments_text": "Fl. Ob., Kla., Fg., ",
+    "instruments": [
+      "Flöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott"
+    ]
+  },
+  {
+    "name": "18. Klavierkonzert",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Klav. Solo, 2 Trp., 2 Hrn., 2 Pos., Bt., 2x Vl., 2x Vla., 2x Vc., Kb., Pauk., Schz.",
+    "instruments": [
+      "Klavier",
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Viloine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Pauke",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "43. Klaviertrio",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Vi., Vc., Klav.",
+    "instruments": [
+      "Violine",
+      "Cello",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "17 Klaviervariationen ",
+    "type": "17 Variationen",
+    "date": 2025,
+    "instruments_text": "Klav.",
+    "instruments": [
+      "Klavier"
+    ]
+  },
+  {
+    "name": "3. Hornsonate",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Hrn., Klav.",
+    "instruments": [
+      "Horn",
+      "Klavier"
+    ]
+  },
+  {
+    "name": "Musik XLVI",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "4 Trp., Vl. Solo, 2x Vl., 2x Vla., 2x Vc., Kb., Klav., Schz.",
+    "instruments": [
+      "Trompete",
+      "Violine",
+      "Viola",
+      "Cello",
+      "Kontrabass",
+      "Klavier",
+      "Schlagzeug"
+    ]
+  },
+  {
+    "name": "Klavierquintett",
+    "type": "4 Sätze",
+    "date": 2025,
+    "instruments_text": "Trp., 2 Hrn., 2 Pos., Bt., Klav.",
+    "instruments": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Basstuba",
+      "Klavier"
+    ]
+  }
+]

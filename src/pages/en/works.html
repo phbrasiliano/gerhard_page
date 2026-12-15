@@ -1,0 +1,27 @@
+      <h1 class="page-title">Compositions</h1>
+      <p>$works_count works since 1980, from piano music to opera.</p>
+      <div class="dropdown dropright p-3">
+        <button type="button" id="filterButton" class="btn btn-link dropdown-toggle p-0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Filter by instrument
+        </button>
+        <div class="dropdown-menu works-filter" aria-labelledby="filterButton">
+          <a class="dropdown-item reset active" href="#">All</a>
+$filter_items
+        </div>
+      </div>
+      <div class="table-container">
+        <table class="table works-table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Opus</th>
+              <th scope="col">Instruments</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+$works_rows
+          </tbody>
+        </table>
+        <p>* these compositions were published by the Wiener Waldhorn Verein Verlag</p>
+      </div>
