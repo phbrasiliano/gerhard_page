@@ -5,20 +5,30 @@ Usage (from the repository root):
 
     python3 build.py
 
-Writes one index.html per page (German at the root, English under en/) and
-sitemap.xml. The generated files are what gets uploaded to the server; edit
-src/ and data/, never the generated files, then run this script again.
+Writes the complete website into public/: one index.html per page (German at
+the top level, English under en/), sitemap.xml, robots.txt, and every CSS,
+JavaScript and image file the pages refer to. Upload the contents of public/
+to the server, and nothing else.
+
+public/ is deleted and recreated on every run, so never edit files in it:
+edit src/, data/, main.css, js/ or images/ and run this script again.
 
 Uses only the Python standard library.
 """
 import html
 import json
+import re
+import shutil
 from pathlib import Path
 from string import Template
+from urllib.parse import urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
+OUT = ROOT / "public"
 WORKS_FILE = ROOT / "data" / "works.json"
+# Files to publish that no page links to.
+EXTRA_FILES = ("robots.txt",)
 SITE_URL = "https://gerhardstalze.at/"
 LANGS = ("de", "en")
 DEFAULT_LANG = "de"
@@ -228,7 +238,7 @@ def build_page(layout, key, lang, works):
         content=content.rstrip("\n"),
         scripts=scripts,
     )
-    out = ROOT / info["path"] / "index.html"
+    out = OUT / info["path"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8", newline="\n")
     return out
@@ -250,18 +260,88 @@ def build_sitemap():
         + "\n".join(entries)
         + "\n</urlset>\n"
     )
-    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
+    (OUT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
+
+
+# Matches src="...", href="..." and srcset="..." attributes in the generated HTML.
+HTML_REF = re.compile(r'(?:src|href)="([^"]+)"|srcset="([^"]+)"')
+# Matches url(...) in CSS.
+CSS_REF = re.compile(r'url\(\s*[\'"]?([^\'")]+)[\'"]?\s*\)')
+BASE = "https://build.invalid/"  # placeholder origin used to resolve relative links
+
+
+def local_files(refs, from_path):
+    """Turn links found in the file at from_path (relative to the site root) into
+    the site files they point to. Skips other websites, mailto:/tel: links,
+    #anchors and links to pages (which end in "/")."""
+    files = set()
+    for ref in refs:
+        ref = html.unescape(ref).strip()
+        if not ref or ref.startswith("#"):
+            continue
+        url = urlparse(urljoin(BASE + from_path, ref))
+        if f"{url.scheme}://{url.netloc}/" != BASE or url.path.endswith("/"):
+            continue
+        files.add(url.path.lstrip("/"))
+    return files
+
+
+def html_references(page_file):
+    rel = page_file.relative_to(OUT).as_posix()
+    refs = []
+    for plain, srcset in HTML_REF.findall(page_file.read_text(encoding="utf-8")):
+        if plain:
+            refs.append(plain)
+        else:  # "a.jpg 900w, b.jpg 1600w" -> ["a.jpg", "b.jpg"]
+            refs.extend(part.split()[0] for part in srcset.split(",") if part.strip())
+    return local_files(refs, rel)
+
+
+def css_references(rel):
+    return local_files(CSS_REF.findall((ROOT / rel).read_text(encoding="utf-8")), rel)
+
+
+def copy_assets(page_files):
+    """Copy every file the pages (and their CSS) refer to, plus EXTRA_FILES,
+    from the repository into public/. Stops if a referenced file is missing."""
+    needed = {}  # site path -> what refers to it (for the error message)
+    for page in page_files:
+        for rel in html_references(page):
+            needed.setdefault(rel, page.relative_to(OUT).as_posix())
+    for rel in [r for r in needed if r.endswith(".css")]:
+        for ref in css_references(rel):
+            needed.setdefault(ref, rel)
+    for rel in EXTRA_FILES:
+        needed.setdefault(rel, "EXTRA_FILES in build.py")
+
+    for rel, referrer in sorted(needed.items()):
+        source = ROOT / rel
+        if not source.is_file():
+            raise SystemExit(f"error: {referrer} refers to {rel}, which does not exist")
+        target = OUT / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+    return sorted(needed)
 
 
 def main():
+    # Start from an empty public/ so files that are no longer used disappear.
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+
     layout = Template((SRC / "layout.html").read_text(encoding="utf-8"))
     works = load_works()
+    page_files = []
     for key in PAGES:
         for lang in LANGS:
             out = build_page(layout, key, lang, works)
-            print("wrote", out.relative_to(ROOT).as_posix())
+            page_files.append(out)
+            print("wrote ", out.relative_to(ROOT).as_posix())
     build_sitemap()
-    print("wrote sitemap.xml")
+    print("wrote  public/sitemap.xml")
+    for rel in copy_assets(page_files):
+        print("copied public/" + rel)
     print(f"{len(works)} works")
 
 

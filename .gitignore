@@ -1,0 +1,6 @@
+# The built website: recreated by build.py on every run.
+public/
+
+# Python cache files.
+__pycache__/
+*.pyc
