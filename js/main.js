@@ -9,7 +9,7 @@ function navLangSwitch(lang) {
   $("#bioNav").text(labels.bio);
   $("#worksNav").text(labels.works);
   $("#contactNav").text(labels.contact);
-  $("#lanButton").text(labels.lang);
+  $("#lanButton").text(labels.lang).attr("lang", labels.lang.toLowerCase());
   // Keep the document language in step, for screen readers and search engines.
   document.documentElement.lang = lang;
 }
