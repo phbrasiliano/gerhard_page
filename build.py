@@ -180,7 +180,7 @@ def person_jsonld(lang):
         "@type": "Person",
         "name": "Gerhard Stalze",
         "url": SITE_URL,
-        "image": SITE_URL + "images/gerhard.jpg",
+        "image": SITE_URL + "images/gerhard-1200.jpg",
         "jobTitle": p["jobTitle"],
         "description": p["description"],
         "birthDate": "1952",
